@@ -1,35 +1,63 @@
+# 📊 Student Performance Data Analysis
 
-# Student Performance Data Analysis
+## 📌 Project Overview
+This project analyzes student academic performance using Python and popular data analysis libraries. It evaluates student marks, calculates percentages, assigns grades, identifies top performers, and generates visual insights through charts.
 
-## Project Overview
-This project analyzes student academic performance
-using Python.
+## 🎯 Objectives
+- Analyze student academic performance.
+- Calculate total marks and percentages.
+- Identify missing values.
+- Calculate subject-wise averages.
+- Assign grades based on student percentages.
+- Visualize performance using charts.
 
-## Technologies Used
+## 🛠️ Technologies Used
 - Python
 - NumPy
 - Pandas
 - Matplotlib
 - Google Colab
 
-## Dataset
-The dataset contains 10 students with marks in
-Maths, Science, English and attendance.
+## 📁 Project Files
+| File | Description |
+|---|---|
+| `student_performance.csv` | Student dataset |
+| `subject_averages.png` | Subject-wise average marks |
+| `student_performance.png` | Student percentage comparison |
+| `grade_distribution.png` | Grade distribution chart |
 
-## Analysis Performed
-1. Dataset exploration
-2. Missing value identification
-3. Total marks calculation
-4. Percentage calculation
-5. Grade assignment
-6. Class performance statistics
-7. Topper identification
-8. Data visualization
+## 📈 Visualizations
 
-## Visualizations
-- Subject-wise average marks
-- Student performance comparison
-- Grade distribution
+### 1. Subject-wise Average Marks
+![Subject Averages](subject_averages.png)
 
-## Author
-Bhumi Oza
+### 2. Student Performance Comparison
+![Student Performance](student_performance.png)
+
+### 3. Grade Distribution
+![Grade Distribution](grade_distribution.png)
+
+## 🔍 Analysis Performed
+1. Loaded and explored the student dataset.
+2. Checked for missing values.
+3. Calculated total marks and percentages.
+4. Assigned grades using conditional statements.
+5. Calculated class average, highest and lowest percentages.
+6. Identified the class topper.
+7. Created visualizations to understand student performance.
+
+## 💡 Key Learnings
+- Working with Pandas DataFrames.
+- Performing numerical calculations using NumPy.
+- Handling and analyzing CSV datasets.
+- Creating visualizations using Matplotlib.
+- Understanding basic data analysis workflows.
+
+## 👩‍💻 Author
+**Bhumi Oza**
+
+GitHub: [Bhumioza02](https://github.com/Bhumioza02)
+
+---
+
+*Week 1 Internship Project – Student Performance Data Analysis*
